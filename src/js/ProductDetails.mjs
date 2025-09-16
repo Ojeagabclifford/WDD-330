@@ -29,7 +29,7 @@ export default class ProductDetails {
         img.src = this.product.Image;
         img.alt = this.product.NameWithoutBrand;
         price.textContent = `$${this.product.FinalPrice}`;
-        dic.textContent = `{this.product.DiscountPrice}`
+        dic.textContent = `${this.product.DiscountPrice}`
         
         color.textContent = this.product.Colors.map(color => color.ColorName).join(", ");
 
